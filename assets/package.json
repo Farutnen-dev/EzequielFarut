@@ -1,0 +1,19 @@
+{
+  "name": "ezequiel-farut-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maqueta privada de Ezequiel Farut en React",
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node serve.cjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "react": "file:vendor/react-19.3.1.tgz",
+    "react-dom": "file:vendor/react-dom-19.3.1.tgz",
+    "scheduler": "file:vendor/scheduler-0.28.0.tgz",
+    "framer-motion": "file:vendor/framer-motion-15.0.3.tgz",
+    "motion-dom": "file:vendor/motion-dom-15.0.3.tgz",
+    "motion-utils": "file:vendor/motion-utils-15.0.0.tgz"
+  }
+}
