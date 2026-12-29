@@ -868,3 +868,12 @@ html:has(.hv-full[open]){overflow:hidden}
  .hv-full .hv-spot .hv-split{inset:20% 0 2%}
  .hv-full .hv-credit{font-size:10px;line-height:1.25}
 }
+
+/* Ajustes de identidad para celular */
+.personal-socials a[href*="instagram.com"]::before{content:"◎";font-size:1.2em;line-height:1}
+.personal-socials a[href*="tiktok.com"]::before{content:"♪";font-size:1.18em;line-height:1}
+.personal-socials a[href*="instagram.com"]{background:#17121e;border-color:#d94f9c88}
+.personal-socials a[href*="tiktok.com"]{background:#10151b;border-color:#41dce588}
+@media(hover:hover){.personal-socials a[href*="instagram.com"]:hover{background:linear-gradient(120deg,#6b35c9,#d62976 58%,#f6a23a);border-color:#f6a23a}.personal-socials a[href*="tiktok.com"]:hover{background:linear-gradient(110deg,#16181e 0 50%,#e62d54 50% 66%,#27d9e8 66%);border-color:#27d9e8}}
+@media(max-width:900px){.personal-hero{isolation:isolate;min-height:100svh;padding:calc(var(--ef-head) + 30px) 0 26px;background:#101722}.personal-hero::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,rgba(8,12,20,.35) 0%,rgba(8,12,20,.48) 28%,rgba(8,12,20,.82) 72%,#101722 100%),url("assets/perfil-card.jpg") center 36%/cover no-repeat}.personal-layout{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:0;padding-block:18px;position:relative}.personal-copy,.personal-card{display:contents}.personal-card img,.personal-card .personal-kicker,.personal-card h2{display:none}.personal-copy h1{order:1;max-width:13ch;text-shadow:0 2px 22px #000b}.personal-socials{order:2;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.personal-socials a{min-height:50px;gap:9px}.personal-copy p{order:3;margin-top:20px;text-shadow:0 2px 14px #000b}.personal-actions{order:4;display:grid;grid-template-columns:1fr;width:100%;margin-top:20px}.personal-actions a{width:100%;min-height:54px}.personal-secondary{grid-column:1/-1}.personal-copy small,.personal-foot{display:none}}
+#inicio .personal-copy>small{display:none}
